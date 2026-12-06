@@ -30,7 +30,7 @@ The current schematic includes multiples sections :
 
 This is the first verison of the PCB layout, I am trying to keep the board compact while having proper routing.
 So far I am having issues around the placement of the components, having all the components to fit on a small board, while keeping routes clean. 
-It also is my first PCB board. I want to learn the hard way. I plan on designing a small PCB to test the process from design to making to testing at home, before going on with a full PCB. (probably costy to say the less)
+It also is my first PCB board. I want to learn the hard way. I plan on designing a small PCB to test the process from design, to making, to testing at home, before going on with a full PCB. (probably costy to say the less)
 I am currently working on improving component placement, as I might add small changes to some components.
 I also need to ensure the power section of the board is well designed to reduce potential stupid errors that would be costing me alot.
 
