@@ -13,3 +13,7 @@ I decided to focus on the [TPS6300x](https://www.ti.com/lit/ds/slvs520c/slvs520c
 <img width="306" height="267" alt="image" src="https://github.com/user-attachments/assets/377b45a7-5b36-4717-8cb3-b064712de4b3"/><br>   
 As shown in the figure above, the efficiency of the TPS63001 is roughly 65% to 80% on low current load, reaching 90%-95% at an output current of 0.2 to 0.3A, which is the estimated load of the rail (for now, to be confirmed with further tests).
 Note that power-save is enabled on the figure above, while it is disabled in this design. Disabling it keeps the switching frequency fixed and should avoid a variable frequency output ripple.
+
+<img width="1045" height="491" alt="image" src="https://github.com/user-attachments/assets/1f99fe81-0843-4892-ac42-2244ae1106dc" />
+
+This is the current version of the schematic of the Buck Boost Converter part. A reversed battery would destroy the board, which is why I added diode D3. Diode D4 allows to flash and configure the board without the battery plugged in, simply with a USB connection. R9 is used exclusivly for PCB testing. Removing it electrically isolate the converter from the 3.3V rail, allowing the board to be tested independently in case of a short-circuit on the 3.3V line.
