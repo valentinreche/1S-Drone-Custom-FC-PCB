@@ -11,6 +11,7 @@ The goal is to have a fully working drone, with a custom-made 1S Flight Controll
 ## Components (list under review)
 I am basing the FC on few components :
 - Motors : HappyModel SE0802 25000 Kv
+- LiPo Batteries : GN3 380mah 60C LiPo Batteries
 
 ## Schematic (draft)
 The current schematic includes multiples sections :
