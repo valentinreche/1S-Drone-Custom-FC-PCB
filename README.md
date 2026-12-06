@@ -16,7 +16,7 @@ I am basing the FC on few components :
 ## Schematic (draft)
 The current schematic includes multiples sections :
 - [Power managment](HARDWARE.md#1-power-management) : Buck Boost Converter for a 3.3V supply from main LiPo battery
-- MCU : STM32 F405, I chose this version of STM32 MCU for the high performance and motor control, after making research on the [official website](https://wiki.st.com/stm32mcu/wiki/STM32StepByStep:STM32MCU_basics)
+- MCU : [STM32F405](https://wiki.st.com/stm32mcu/wiki/STM32StepByStep:STM32MCU_basics), I chose this version of STM32 MCU for the high performance and motor control.
 - IMU : MPU-6000
 - USB-C Section : For the USB-C connectivity and devlopment
 - Motor Outputs
