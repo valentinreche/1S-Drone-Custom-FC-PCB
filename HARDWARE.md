@@ -1,6 +1,15 @@
-In this file, I will be explaining the choices I made over each component choice, from the first version (the one I'm currently working on) the the final version.
+# Hardware 
 
-A first selection of the hardware material was chosen using AI to help me shorten my research time, but as the project is for me to make a flight controller (and not for an AI to make one),I wanted to make more research over
-precise and optimal components, as well as being able to explain the choice of component, which I am doing in this file.
+In this file, I will be explaining the choices I made behind each component choice, from the first version (the one I'm currently working on) to the final version.
+
+A first selection of the hardware components was chosen using AI to help me shorten my research time, but as the project is for me to make a flight controller (and not for an AI to make one),I wanted to make more research over
+precise and suitable components, as well as being able to explain the choice of component, which I am doing in this file.
 
 ## 1. Power Management
+
+Regarding the present choice of 1S LiPo battery, we need to supply the MCU and gyro from a regulated 3.3V rail, as a fully charged LiPo cell is 4.2V, and discharges to about 3V. A suitable solution for that is to use a Buck-Boost converter (well suited solution for a 1S build, as for 2S and more, 5V buck and 3.3V LDO is commonly used).  
+I decided to focus on the [TPS6300x](https://www.ti.com/lit/ds/slvs520c/slvs520c.pdf) family for this particular step, by choosing the TPS63001 since it has a fixed 3.3V output compared to the fixed 5V of the TPS63002 or the adjustable 1.2V to 5.5V of the TPS63000.
+
+<img width="306" height="267" alt="image" src="https://github.com/user-attachments/assets/377b45a7-5b36-4717-8cb3-b064712de4b3"/><br>   
+As shown in the figure above, the efficiency of the TPS63001 is roughly 65% to 80% on low current load, reaching 90%-95% at an output current of 0.2 to 0.3A, which is the estimated load of the rail (for now, to be confirmed with further tests).
+Note that power-save is enabled on the figure above, while it is disabled in this design. Disabling it keeps the switching frequency fixed and should avoid a variable frequency output ripple.
