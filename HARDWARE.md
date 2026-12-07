@@ -16,4 +16,4 @@ Note that power-save is enabled on the figure above, while it is disabled in thi
 
 <img width="1045" height="491" alt="image" src="https://github.com/user-attachments/assets/1f99fe81-0843-4892-ac42-2244ae1106dc" />
 
-This is the current version of the schematic of the Buck Boost Converter part. A reversed battery would destroy the board, which is why I added diode D3. Diode D4 allows to flash and configure the board without the battery plugged in, simply with a USB connection. R9 is used exclusivly for PCB testing. Removing it electrically isolate the converter from the 3.3V rail, allowing the board to be tested independently in case of a short-circuit on the 3.3V line.
+This is the current version of the schematic of the Buck Boost Converter part. A reversed battery could damage the flight controller, which is why I added diode D3. Diode D4 allows flashing and configure the board without the battery plugged in, simply with a USB connection. R9 is used exclusively for PCB testing. Removing it electrically isolates the converter from the 3.3V rail, allowing the FC / the converter to be tested independently in case of a short-circuit on the 3.3V line.
