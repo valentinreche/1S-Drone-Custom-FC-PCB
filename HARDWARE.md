@@ -17,3 +17,11 @@ Note that power-save is enabled on the figure above, while it is disabled in thi
 <img width="1045" height="491" alt="image" src="https://github.com/user-attachments/assets/1f99fe81-0843-4892-ac42-2244ae1106dc" />
 
 This is the current version of the schematic of the Buck Boost Converter part. A reversed battery could damage the flight controller, which is why I added diode D3. Diode D4 allows flashing and configure the board without the battery plugged in, simply with a USB connection. R9 is used exclusively for PCB testing. Removing it electrically isolates the converter from the 3.3V rail, allowing the FC / the converter to be tested independently in case of a short-circuit on the 3.3V line.
+
+## 2. Battery Voltage Sense
+
+Like for any drone, this flight controller must monitor the battery voltage during flight, so that the pilot can land the drone before the LiPo cells is over-discharged.
+
+<img width="430" height="395" alt="image" src="https://github.com/user-attachments/assets/209315d3-8885-4536-b9f4-84f5a97c4f21" />
+
+On the figure above, R3 and R4 form a voltage divider that scales the battery voltage down by 2, so that it stays in the 0 to 3.3V input range of the MCU. The two resistors keep the divider current low (about 0.2mA), while keeping the source impedance low enough for an accurate reading. C21 filters the noise on VBAT_SENSE, coming from the motors. The voltage measurement is taken before D3, so it reads the real battery voltage. When the board is powered by USB only, it should read close to 0V, but D3 has a small reverse leakage current that may leave a small residual reading. It will be checked by further measurements, on the prototype.
