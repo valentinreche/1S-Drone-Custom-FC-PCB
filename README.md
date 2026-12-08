@@ -38,6 +38,7 @@ I also need to ensure the power section of the board is well designed to reduce 
 
 ## Devlopment Log
 
-- November 2026 : Started Schematic and PCB Layout
+- October 2026 : Created Schematic
+- November 2026 : Started designing the PCB Layout
 - December 2026 : Reviewing the layout and finalizing components by checking compatibility and requirements
   
