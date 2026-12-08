@@ -25,6 +25,7 @@ The current schematic includes multiples sections :
   Hardware is still in development, I made choices over current MCU and IMU that are soumises a des under potential changes
 
 <img width="3332" height="2362" alt="SCH_Schematic1_1-P1_2026-12-06" src="https://github.com/user-attachments/assets/4f2cbcaa-d1f2-4bd8-88e2-7f1a6440210f" />
+Figure above is the pre update schematic (I figured out the ELRS receiver needs 5V and not 3.3V, so it needs further adjustments). I'll post under this the completed schematic when done.
 
 ## PCB Layout (draft)
 
