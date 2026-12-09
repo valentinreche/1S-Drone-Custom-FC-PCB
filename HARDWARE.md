@@ -28,9 +28,9 @@ On the figure above, R3 and R4 form a voltage divider that scales the battery vo
 
 ## 3. 5V Boost Converter (Receiver Supply)
 
-The ELRS receiver I checked specify a 5V supply, and none specifies a 3.3V operation. Since the main rail is 3.3V, I needed to add a small boost converter TPS61023 that create a separate 5V rail for receiver connector. 
+I haven't decided which ELRS receiver i am going to use, but on all those I checked, a 5V supply is needed and none specifies a 3.3V operation. Since the main rail is 3.3V, I needed to add a small boost converter TPS61023 that create a separate 5V rail for receiver connector. 
 
 <img width="415" height="189" alt="image" src="https://github.com/user-attachments/assets/bc841710-8573-4d98-b567-d1b2ebf7ff89" />
 
-Above is the schematic of this 5V Boost Converter. The converter is powered by from VSYS, so the receiver works from either the battery or USB. This setup is far more powerful than what the what the receiver needs, but it is tiny and fit the datasheet's recommandation.
+Above is the schematic of this 5V Boost Converter. The converter is powered by from VSYS, so the receiver works from either the battery or USB. This setup is far more powerful than what the what the receiver needs, but it is doesn't draw that much current, is tiny and fit the datasheet's recommandation.
 
