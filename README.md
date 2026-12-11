@@ -7,6 +7,7 @@ State : Work in progress
 
 I am building a 1S drone to enhance my engineering skills and to prepare me for the Embedded System major.
 The goal is to have a fully working drone, with a custom-made 1S Flight Controller, focusing on a low-cost high flight time aspect of the drone, with a potential FVP upgrade.
+Future enhancements would focus about the addition of FPV system (redisigning the PCB), development of my own flight firmware in C (instead of BetaFlight) and finnaly PCB design of 4in1 ESC Board.
 
 ## Components (list under review)
 I am basing the FC on few components :
